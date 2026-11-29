@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T13:57:16.488Z",
+  "updated": "2026-11-29T01:04:13.696Z",
   "eastern": [
     {
       "rank": 1,
@@ -90,12 +90,12 @@
       "tri": "ORL",
       "name": "Orlando Magic",
       "shortName": "Magic",
-      "wins": 7,
+      "wins": 8,
       "losses": 10,
-      "pct": ".412",
-      "gb": "7.5",
-      "streak": "L2",
-      "l10": "5-5"
+      "pct": ".444",
+      "gb": "7",
+      "streak": "W1",
+      "l10": "6-4"
     },
     {
       "rank": 9,
@@ -115,10 +115,10 @@
       "name": "Washington Wizards",
       "shortName": "Wizards",
       "wins": 7,
-      "losses": 12,
-      "pct": ".368",
-      "gb": "8.5",
-      "streak": "L1",
+      "losses": 13,
+      "pct": ".350",
+      "gb": "9",
+      "streak": "L2",
       "l10": "3-7"
     },
     {
