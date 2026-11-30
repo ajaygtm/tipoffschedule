@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:50:18.916Z",
+  "updated": "2026-11-30T16:39:29.251Z",
   "eastern": [
     {
       "rank": 1,
@@ -221,6 +221,18 @@
     },
     {
       "rank": 4,
+      "tri": "MIN",
+      "name": "Minnesota Timberwolves",
+      "shortName": "Timberwolves",
+      "wins": 15,
+      "losses": 6,
+      "pct": ".714",
+      "gb": "2",
+      "streak": "W1",
+      "l10": "7-3"
+    },
+    {
+      "rank": 5,
       "tri": "MEM",
       "name": "Memphis Grizzlies",
       "shortName": "Grizzlies",
@@ -232,27 +244,15 @@
       "l10": "8-2"
     },
     {
-      "rank": 5,
-      "tri": "MIN",
-      "name": "Minnesota Timberwolves",
-      "shortName": "Timberwolves",
-      "wins": 14,
-      "losses": 6,
-      "pct": ".700",
-      "gb": "2.5",
-      "streak": "L1",
-      "l10": "7-3"
-    },
-    {
       "rank": 6,
       "tri": "POR",
       "name": "Portland Trail Blazers",
       "shortName": "Trail Blazers",
-      "wins": 13,
+      "wins": 14,
       "losses": 6,
-      "pct": ".684",
-      "gb": "3",
-      "streak": "W3",
+      "pct": ".700",
+      "gb": "2.5",
+      "streak": "W4",
       "l10": "7-3"
     },
     {
@@ -284,11 +284,11 @@
       "tri": "GSW",
       "name": "Golden State Warriors",
       "shortName": "Warriors",
-      "wins": 10,
+      "wins": 11,
       "losses": 9,
-      "pct": ".526",
-      "gb": "6",
-      "streak": "L1",
+      "pct": ".550",
+      "gb": "5.5",
+      "streak": "W1",
       "l10": "4-6"
     },
     {
@@ -321,10 +321,10 @@
       "name": "New Orleans Pelicans",
       "shortName": "Pelicans",
       "wins": 6,
-      "losses": 14,
-      "pct": ".300",
-      "gb": "10.5",
-      "streak": "W1",
+      "losses": 15,
+      "pct": ".286",
+      "gb": "11",
+      "streak": "L1",
       "l10": "2-8"
     },
     {
@@ -333,11 +333,11 @@
       "name": "LA Clippers",
       "shortName": "Clippers",
       "wins": 4,
-      "losses": 14,
-      "pct": ".222",
-      "gb": "11.5",
-      "streak": "L6",
-      "l10": "3-7"
+      "losses": 15,
+      "pct": ".211",
+      "gb": "12",
+      "streak": "L7",
+      "l10": "2-8"
     },
     {
       "rank": 14,
@@ -357,10 +357,10 @@
       "name": "Sacramento Kings",
       "shortName": "Kings",
       "wins": 2,
-      "losses": 16,
-      "pct": ".111",
-      "gb": "13.5",
-      "streak": "L2",
+      "losses": 17,
+      "pct": ".105",
+      "gb": "14",
+      "streak": "L3",
       "l10": "1-9"
     }
   ]

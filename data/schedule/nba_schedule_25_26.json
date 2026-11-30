@@ -3,10 +3,10 @@
     "version": 1,
     "request": "http://nba.cloud/league/00/2025-26/scheduleleaguev2?Format=json",
     "time": "2025-10-05T08:40:17.4017Z",
-    "scores_updated_utc": "2026-11-30T01:50:18.141Z",
+    "scores_updated_utc": "2026-11-30T16:39:28.828Z",
     "source": "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json",
     "season": "2025-26",
-    "schedule_synced_utc": "2026-11-30T01:49:56.937Z"
+    "schedule_synced_utc": "2026-11-30T16:39:11.541Z"
   },
   "leagueSchedule": {
     "seasonYear": "2025-26",
