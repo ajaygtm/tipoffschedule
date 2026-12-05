@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:28:07.744Z",
+  "updated": "2026-12-05T14:03:24.120Z",
   "eastern": [
     {
       "rank": 1,
@@ -7,11 +7,11 @@
       "name": "Philadelphia 76ers",
       "shortName": "76ers",
       "wins": 18,
-      "losses": 5,
-      "pct": ".783",
+      "losses": 6,
+      "pct": ".750",
       "gb": "-",
-      "streak": "W2",
-      "l10": "8-2"
+      "streak": "L1",
+      "l10": "7-3"
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "wins": 14,
       "losses": 7,
       "pct": ".667",
-      "gb": "3",
+      "gb": "2.5",
       "streak": "W4",
       "l10": "9-1"
     },
@@ -33,33 +33,33 @@
       "wins": 14,
       "losses": 7,
       "pct": ".667",
-      "gb": "3",
+      "gb": "2.5",
       "streak": "W2",
       "l10": "6-4"
     },
     {
       "rank": 4,
+      "tri": "ATL",
+      "name": "Atlanta Hawks",
+      "shortName": "Hawks",
+      "wins": 14,
+      "losses": 8,
+      "pct": ".636",
+      "gb": "3",
+      "streak": "W1",
+      "l10": "7-3"
+    },
+    {
+      "rank": 5,
       "tri": "BOS",
       "name": "Boston Celtics",
       "shortName": "Celtics",
       "wins": 14,
       "losses": 8,
       "pct": ".636",
-      "gb": "3.5",
+      "gb": "3",
       "streak": "W2",
       "l10": "4-6"
-    },
-    {
-      "rank": 5,
-      "tri": "ATL",
-      "name": "Atlanta Hawks",
-      "shortName": "Hawks",
-      "wins": 13,
-      "losses": 8,
-      "pct": ".619",
-      "gb": "4",
-      "streak": "L2",
-      "l10": "6-4"
     },
     {
       "rank": 6,
@@ -69,7 +69,7 @@
       "wins": 12,
       "losses": 10,
       "pct": ".545",
-      "gb": "5.5",
+      "gb": "5",
       "streak": "L4",
       "l10": "6-4"
     },
@@ -81,7 +81,7 @@
       "wins": 10,
       "losses": 10,
       "pct": ".500",
-      "gb": "6.5",
+      "gb": "6",
       "streak": "W3",
       "l10": "7-3"
     },
@@ -93,7 +93,7 @@
       "wins": 10,
       "losses": 12,
       "pct": ".455",
-      "gb": "7.5",
+      "gb": "7",
       "streak": "W1",
       "l10": "4-6"
     },
@@ -105,7 +105,7 @@
       "wins": 8,
       "losses": 13,
       "pct": ".381",
-      "gb": "9",
+      "gb": "8.5",
       "streak": "L2",
       "l10": "3-7"
     },
@@ -117,7 +117,7 @@
       "wins": 8,
       "losses": 13,
       "pct": ".381",
-      "gb": "9",
+      "gb": "8.5",
       "streak": "L1",
       "l10": "6-4"
     },
@@ -129,7 +129,7 @@
       "wins": 8,
       "losses": 14,
       "pct": ".364",
-      "gb": "9.5",
+      "gb": "9",
       "streak": "W2",
       "l10": "4-6"
     },
@@ -141,7 +141,7 @@
       "wins": 7,
       "losses": 15,
       "pct": ".318",
-      "gb": "10.5",
+      "gb": "10",
       "streak": "L4",
       "l10": "3-7"
     },
@@ -153,7 +153,7 @@
       "wins": 6,
       "losses": 15,
       "pct": ".286",
-      "gb": "11",
+      "gb": "10.5",
       "streak": "W1",
       "l10": "3-7"
     },
@@ -165,7 +165,7 @@
       "wins": 5,
       "losses": 15,
       "pct": ".250",
-      "gb": "11.5",
+      "gb": "11",
       "streak": "L1",
       "l10": "2-8"
     },
@@ -177,7 +177,7 @@
       "wins": 5,
       "losses": 18,
       "pct": ".217",
-      "gb": "13",
+      "gb": "12.5",
       "streak": "W3",
       "l10": "4-6"
     }
@@ -188,11 +188,11 @@
       "tri": "SAS",
       "name": "San Antonio Spurs",
       "shortName": "Spurs",
-      "wins": 18,
+      "wins": 19,
       "losses": 5,
-      "pct": ".783",
+      "pct": ".792",
       "gb": "-",
-      "streak": "W1",
+      "streak": "W2",
       "l10": "7-3"
     },
     {
@@ -203,7 +203,7 @@
       "wins": 17,
       "losses": 5,
       "pct": ".773",
-      "gb": "0.5",
+      "gb": "1",
       "streak": "W5",
       "l10": "8-2"
     },
@@ -215,7 +215,7 @@
       "wins": 17,
       "losses": 5,
       "pct": ".773",
-      "gb": "0.5",
+      "gb": "1",
       "streak": "W1",
       "l10": "7-3"
     },
@@ -227,7 +227,7 @@
       "wins": 17,
       "losses": 6,
       "pct": ".739",
-      "gb": "1",
+      "gb": "1.5",
       "streak": "W3",
       "l10": "8-2"
     },
@@ -239,7 +239,7 @@
       "wins": 15,
       "losses": 7,
       "pct": ".682",
-      "gb": "2.5",
+      "gb": "3",
       "streak": "W1",
       "l10": "6-4"
     },
@@ -251,31 +251,31 @@
       "wins": 15,
       "losses": 8,
       "pct": ".652",
-      "gb": "3",
+      "gb": "3.5",
       "streak": "L3",
       "l10": "6-4"
     },
     {
       "rank": 7,
-      "tri": "DAL",
-      "name": "Dallas Mavericks",
-      "shortName": "Mavericks",
-      "wins": 12,
-      "losses": 9,
-      "pct": ".571",
-      "gb": "5",
-      "streak": "L2",
-      "l10": "5-5"
-    },
-    {
-      "rank": 8,
       "tri": "DEN",
       "name": "Denver Nuggets",
       "shortName": "Nuggets",
       "wins": 11,
       "losses": 9,
       "pct": ".550",
-      "gb": "5.5",
+      "gb": "6",
+      "streak": "L3",
+      "l10": "5-5"
+    },
+    {
+      "rank": 8,
+      "tri": "DAL",
+      "name": "Dallas Mavericks",
+      "shortName": "Mavericks",
+      "wins": 12,
+      "losses": 10,
+      "pct": ".545",
+      "gb": "6",
       "streak": "L3",
       "l10": "5-5"
     },
@@ -287,7 +287,7 @@
       "wins": 11,
       "losses": 10,
       "pct": ".524",
-      "gb": "6",
+      "gb": "6.5",
       "streak": "L1",
       "l10": "3-7"
     },
@@ -299,7 +299,7 @@
       "wins": 11,
       "losses": 11,
       "pct": ".500",
-      "gb": "6.5",
+      "gb": "7",
       "streak": "L1",
       "l10": "3-7"
     },
@@ -311,7 +311,7 @@
       "wins": 10,
       "losses": 11,
       "pct": ".476",
-      "gb": "7",
+      "gb": "7.5",
       "streak": "W1",
       "l10": "5-5"
     },
@@ -323,7 +323,7 @@
       "wins": 7,
       "losses": 16,
       "pct": ".304",
-      "gb": "11",
+      "gb": "11.5",
       "streak": "L1",
       "l10": "3-7"
     },
@@ -335,7 +335,7 @@
       "wins": 5,
       "losses": 16,
       "pct": ".238",
-      "gb": "12",
+      "gb": "12.5",
       "streak": "L1",
       "l10": "2-8"
     },
@@ -347,7 +347,7 @@
       "wins": 5,
       "losses": 18,
       "pct": ".217",
-      "gb": "13",
+      "gb": "13.5",
       "streak": "L1",
       "l10": "4-6"
     },
@@ -359,7 +359,7 @@
       "wins": 2,
       "losses": 19,
       "pct": ".095",
-      "gb": "15",
+      "gb": "15.5",
       "streak": "L5",
       "l10": "1-9"
     }
