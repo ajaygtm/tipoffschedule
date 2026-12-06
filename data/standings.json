@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:31:26.848Z",
+  "updated": "2026-12-06T14:13:19.773Z",
   "eastern": [
     {
       "rank": 1,
@@ -27,15 +27,15 @@
     },
     {
       "rank": 3,
-      "tri": "DET",
-      "name": "Detroit Pistons",
-      "shortName": "Pistons",
-      "wins": 14,
-      "losses": 7,
-      "pct": ".667",
+      "tri": "BOS",
+      "name": "Boston Celtics",
+      "shortName": "Celtics",
+      "wins": 15,
+      "losses": 8,
+      "pct": ".652",
       "gb": "2.5",
-      "streak": "W2",
-      "l10": "6-4"
+      "streak": "W3",
+      "l10": "4-6"
     },
     {
       "rank": 4,
@@ -51,15 +51,15 @@
     },
     {
       "rank": 5,
-      "tri": "BOS",
-      "name": "Boston Celtics",
-      "shortName": "Celtics",
+      "tri": "DET",
+      "name": "Detroit Pistons",
+      "shortName": "Pistons",
       "wins": 14,
       "losses": 8,
       "pct": ".636",
       "gb": "3",
-      "streak": "W2",
-      "l10": "4-6"
+      "streak": "L1",
+      "l10": "6-4"
     },
     {
       "rank": 6,
@@ -233,26 +233,26 @@
     },
     {
       "rank": 5,
-      "tri": "POR",
-      "name": "Portland Trail Blazers",
-      "shortName": "Trail Blazers",
-      "wins": 15,
-      "losses": 7,
-      "pct": ".682",
+      "tri": "MEM",
+      "name": "Memphis Grizzlies",
+      "shortName": "Grizzlies",
+      "wins": 16,
+      "losses": 8,
+      "pct": ".667",
       "gb": "3",
       "streak": "W1",
       "l10": "6-4"
     },
     {
       "rank": 6,
-      "tri": "MEM",
-      "name": "Memphis Grizzlies",
-      "shortName": "Grizzlies",
+      "tri": "POR",
+      "name": "Portland Trail Blazers",
+      "shortName": "Trail Blazers",
       "wins": 15,
       "losses": 8,
       "pct": ".652",
       "gb": "3.5",
-      "streak": "L3",
+      "streak": "L1",
       "l10": "6-4"
     },
     {
