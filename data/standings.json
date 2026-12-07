@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:46:20.197Z",
+  "updated": "2026-12-07T16:43:30.080Z",
   "eastern": [
     {
       "rank": 1,
@@ -212,11 +212,11 @@
       "tri": "LAL",
       "name": "Los Angeles Lakers",
       "shortName": "Lakers",
-      "wins": 17,
+      "wins": 18,
       "losses": 5,
-      "pct": ".773",
-      "gb": "1",
-      "streak": "W1",
+      "pct": ".783",
+      "gb": "0.5",
+      "streak": "W2",
       "l10": "7-3"
     },
     {
@@ -224,11 +224,11 @@
       "tri": "MIN",
       "name": "Minnesota Timberwolves",
       "shortName": "Timberwolves",
-      "wins": 17,
+      "wins": 18,
       "losses": 6,
-      "pct": ".739",
-      "gb": "1.5",
-      "streak": "W3",
+      "pct": ".750",
+      "gb": "1",
+      "streak": "W4",
       "l10": "8-2"
     },
     {
@@ -260,11 +260,11 @@
       "tri": "DEN",
       "name": "Denver Nuggets",
       "shortName": "Nuggets",
-      "wins": 11,
+      "wins": 12,
       "losses": 9,
-      "pct": ".550",
-      "gb": "6",
-      "streak": "L3",
+      "pct": ".571",
+      "gb": "5.5",
+      "streak": "W1",
       "l10": "5-5"
     },
     {
@@ -297,10 +297,10 @@
       "name": "Oklahoma City Thunder",
       "shortName": "Thunder",
       "wins": 11,
-      "losses": 11,
-      "pct": ".500",
-      "gb": "7",
-      "streak": "L1",
+      "losses": 12,
+      "pct": ".478",
+      "gb": "7.5",
+      "streak": "L2",
       "l10": "3-7"
     },
     {
@@ -345,11 +345,11 @@
       "name": "LA Clippers",
       "shortName": "Clippers",
       "wins": 5,
-      "losses": 16,
-      "pct": ".238",
-      "gb": "12.5",
-      "streak": "L1",
-      "l10": "2-8"
+      "losses": 17,
+      "pct": ".227",
+      "gb": "13",
+      "streak": "L2",
+      "l10": "1-9"
     },
     {
       "rank": 15,
@@ -357,10 +357,10 @@
       "name": "Sacramento Kings",
       "shortName": "Kings",
       "wins": 2,
-      "losses": 19,
-      "pct": ".095",
-      "gb": "15.5",
-      "streak": "L5",
+      "losses": 20,
+      "pct": ".091",
+      "gb": "16",
+      "streak": "L6",
       "l10": "1-9"
     }
   ]
