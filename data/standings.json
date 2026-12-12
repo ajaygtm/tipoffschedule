@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:28:50.825Z",
+  "updated": "2026-12-12T05:22:59.246Z",
   "eastern": [
     {
       "rank": 1,
@@ -200,11 +200,11 @@
       "tri": "HOU",
       "name": "Houston Rockets",
       "shortName": "Rockets",
-      "wins": 18,
+      "wins": 19,
       "losses": 5,
-      "pct": ".783",
-      "gb": "1",
-      "streak": "W6",
+      "pct": ".792",
+      "gb": "0.5",
+      "streak": "W7",
       "l10": "8-2"
     },
     {
@@ -213,11 +213,11 @@
       "name": "Los Angeles Lakers",
       "shortName": "Lakers",
       "wins": 18,
-      "losses": 5,
-      "pct": ".783",
-      "gb": "1",
-      "streak": "W2",
-      "l10": "7-3"
+      "losses": 6,
+      "pct": ".750",
+      "gb": "1.5",
+      "streak": "L1",
+      "l10": "6-4"
     },
     {
       "rank": 4,
@@ -225,11 +225,11 @@
       "name": "Minnesota Timberwolves",
       "shortName": "Timberwolves",
       "wins": 18,
-      "losses": 6,
-      "pct": ".750",
-      "gb": "1.5",
-      "streak": "W4",
-      "l10": "8-2"
+      "losses": 7,
+      "pct": ".720",
+      "gb": "2",
+      "streak": "L1",
+      "l10": "7-3"
     },
     {
       "rank": 5,
@@ -257,18 +257,6 @@
     },
     {
       "rank": 7,
-      "tri": "DEN",
-      "name": "Denver Nuggets",
-      "shortName": "Nuggets",
-      "wins": 12,
-      "losses": 9,
-      "pct": ".571",
-      "gb": "6",
-      "streak": "W1",
-      "l10": "5-5"
-    },
-    {
-      "rank": 8,
       "tri": "DAL",
       "name": "Dallas Mavericks",
       "shortName": "Mavericks",
@@ -280,16 +268,28 @@
       "l10": "6-4"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "tri": "GSW",
       "name": "Golden State Warriors",
       "shortName": "Warriors",
+      "wins": 13,
+      "losses": 10,
+      "pct": ".565",
+      "gb": "6",
+      "streak": "W2",
+      "l10": "5-5"
+    },
+    {
+      "rank": 9,
+      "tri": "DEN",
+      "name": "Denver Nuggets",
+      "shortName": "Nuggets",
       "wins": 12,
       "losses": 10,
       "pct": ".545",
       "gb": "6.5",
-      "streak": "W1",
-      "l10": "4-6"
+      "streak": "L1",
+      "l10": "5-5"
     },
     {
       "rank": 10,
@@ -332,11 +332,11 @@
       "tri": "UTA",
       "name": "Utah Jazz",
       "shortName": "Jazz",
-      "wins": 6,
+      "wins": 7,
       "losses": 18,
-      "pct": ".250",
-      "gb": "13.5",
-      "streak": "W1",
+      "pct": ".280",
+      "gb": "13",
+      "streak": "W2",
       "l10": "5-5"
     },
     {
@@ -345,10 +345,10 @@
       "name": "LA Clippers",
       "shortName": "Clippers",
       "wins": 5,
-      "losses": 17,
-      "pct": ".227",
-      "gb": "13.5",
-      "streak": "L2",
+      "losses": 18,
+      "pct": ".217",
+      "gb": "14",
+      "streak": "L3",
       "l10": "1-9"
     },
     {
@@ -356,12 +356,12 @@
       "tri": "SAC",
       "name": "Sacramento Kings",
       "shortName": "Kings",
-      "wins": 2,
+      "wins": 3,
       "losses": 20,
-      "pct": ".091",
-      "gb": "16.5",
-      "streak": "L6",
-      "l10": "1-9"
+      "pct": ".130",
+      "gb": "16",
+      "streak": "W1",
+      "l10": "2-8"
     }
   ]
 }
