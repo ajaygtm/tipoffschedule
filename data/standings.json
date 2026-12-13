@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:22:59.246Z",
+  "updated": "2026-12-13T04:01:06.105Z",
   "eastern": [
     {
       "rank": 1,
@@ -7,11 +7,11 @@
       "name": "Philadelphia 76ers",
       "shortName": "76ers",
       "wins": 18,
-      "losses": 7,
-      "pct": ".720",
+      "losses": 8,
+      "pct": ".692",
       "gb": "-",
-      "streak": "L2",
-      "l10": "6-4"
+      "streak": "L3",
+      "l10": "5-5"
     },
     {
       "rank": 2,
@@ -21,7 +21,7 @@
       "wins": 16,
       "losses": 8,
       "pct": ".667",
-      "gb": "1.5",
+      "gb": "1",
       "streak": "W4",
       "l10": "5-5"
     },
@@ -33,7 +33,7 @@
       "wins": 15,
       "losses": 8,
       "pct": ".652",
-      "gb": "2",
+      "gb": "1.5",
       "streak": "W1",
       "l10": "8-2"
     },
@@ -45,7 +45,7 @@
       "wins": 15,
       "losses": 8,
       "pct": ".652",
-      "gb": "2",
+      "gb": "1.5",
       "streak": "W1",
       "l10": "6-4"
     },
@@ -57,7 +57,7 @@
       "wins": 14,
       "losses": 9,
       "pct": ".609",
-      "gb": "3",
+      "gb": "2.5",
       "streak": "L1",
       "l10": "7-3"
     },
@@ -69,7 +69,7 @@
       "wins": 13,
       "losses": 11,
       "pct": ".542",
-      "gb": "4.5",
+      "gb": "4",
       "streak": "W1",
       "l10": "5-5"
     },
@@ -78,11 +78,11 @@
       "tri": "ORL",
       "name": "Orlando Magic",
       "shortName": "Magic",
-      "wins": 11,
+      "wins": 12,
       "losses": 11,
-      "pct": ".500",
-      "gb": "5.5",
-      "streak": "L1",
+      "pct": ".522",
+      "gb": "4.5",
+      "streak": "W1",
       "l10": "6-4"
     },
     {
@@ -93,7 +93,7 @@
       "wins": 10,
       "losses": 13,
       "pct": ".435",
-      "gb": "7",
+      "gb": "6.5",
       "streak": "W2",
       "l10": "5-5"
     },
@@ -103,11 +103,11 @@
       "name": "Cleveland Cavaliers",
       "shortName": "Cavaliers",
       "wins": 10,
-      "losses": 14,
-      "pct": ".417",
+      "losses": 15,
+      "pct": ".400",
       "gb": "7.5",
-      "streak": "L2",
-      "l10": "3-7"
+      "streak": "L3",
+      "l10": "2-8"
     },
     {
       "rank": 10,
@@ -117,33 +117,33 @@
       "wins": 9,
       "losses": 14,
       "pct": ".391",
-      "gb": "8",
+      "gb": "7.5",
       "streak": "W1",
       "l10": "6-4"
     },
     {
       "rank": 11,
-      "tri": "WAS",
-      "name": "Washington Wizards",
-      "shortName": "Wizards",
-      "wins": 9,
-      "losses": 15,
-      "pct": ".375",
-      "gb": "8.5",
-      "streak": "W2",
-      "l10": "5-5"
-    },
-    {
-      "rank": 12,
       "tri": "IND",
       "name": "Indiana Pacers",
       "shortName": "Pacers",
       "wins": 9,
       "losses": 15,
       "pct": ".375",
-      "gb": "8.5",
+      "gb": "8",
       "streak": "L1",
       "l10": "4-6"
+    },
+    {
+      "rank": 12,
+      "tri": "WAS",
+      "name": "Washington Wizards",
+      "shortName": "Wizards",
+      "wins": 9,
+      "losses": 16,
+      "pct": ".360",
+      "gb": "8.5",
+      "streak": "L1",
+      "l10": "5-5"
     },
     {
       "rank": 13,
@@ -153,7 +153,7 @@
       "wins": 8,
       "losses": 15,
       "pct": ".348",
-      "gb": "9",
+      "gb": "8.5",
       "streak": "W3",
       "l10": "5-5"
     },
@@ -162,12 +162,12 @@
       "tri": "CHA",
       "name": "Charlotte Hornets",
       "shortName": "Hornets",
-      "wins": 5,
+      "wins": 6,
       "losses": 17,
-      "pct": ".227",
-      "gb": "11.5",
-      "streak": "L3",
-      "l10": "1-9"
+      "pct": ".261",
+      "gb": "10.5",
+      "streak": "W1",
+      "l10": "2-8"
     },
     {
       "rank": 15,
@@ -175,10 +175,10 @@
       "name": "Milwaukee Bucks",
       "shortName": "Bucks",
       "wins": 5,
-      "losses": 20,
-      "pct": ".200",
+      "losses": 21,
+      "pct": ".192",
       "gb": "13",
-      "streak": "L2",
+      "streak": "L3",
       "l10": "4-6"
     }
   ],
@@ -236,11 +236,11 @@
       "tri": "MEM",
       "name": "Memphis Grizzlies",
       "shortName": "Grizzlies",
-      "wins": 16,
+      "wins": 17,
       "losses": 9,
-      "pct": ".640",
-      "gb": "4",
-      "streak": "L1",
+      "pct": ".654",
+      "gb": "3.5",
+      "streak": "W1",
       "l10": "5-5"
     },
     {
@@ -257,6 +257,18 @@
     },
     {
       "rank": 7,
+      "tri": "GSW",
+      "name": "Golden State Warriors",
+      "shortName": "Warriors",
+      "wins": 14,
+      "losses": 10,
+      "pct": ".583",
+      "gb": "5.5",
+      "streak": "W3",
+      "l10": "6-4"
+    },
+    {
+      "rank": 8,
       "tri": "DAL",
       "name": "Dallas Mavericks",
       "shortName": "Mavericks",
@@ -266,18 +278,6 @@
       "gb": "6",
       "streak": "W1",
       "l10": "6-4"
-    },
-    {
-      "rank": 8,
-      "tri": "GSW",
-      "name": "Golden State Warriors",
-      "shortName": "Warriors",
-      "wins": 13,
-      "losses": 10,
-      "pct": ".565",
-      "gb": "6",
-      "streak": "W2",
-      "l10": "5-5"
     },
     {
       "rank": 9,
