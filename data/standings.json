@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T09:40:47.328Z",
+  "updated": "2026-12-16T05:40:50.360Z",
   "eastern": [
     {
       "rank": 1,
@@ -99,18 +99,6 @@
     },
     {
       "rank": 9,
-      "tri": "CLE",
-      "name": "Cleveland Cavaliers",
-      "shortName": "Cavaliers",
-      "wins": 10,
-      "losses": 15,
-      "pct": ".400",
-      "gb": "7.5",
-      "streak": "L3",
-      "l10": "2-8"
-    },
-    {
-      "rank": 10,
       "tri": "CHI",
       "name": "Chicago Bulls",
       "shortName": "Bulls",
@@ -122,7 +110,7 @@
       "l10": "6-4"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "tri": "IND",
       "name": "Indiana Pacers",
       "shortName": "Pacers",
@@ -132,6 +120,18 @@
       "gb": "7.5",
       "streak": "W1",
       "l10": "5-5"
+    },
+    {
+      "rank": 11,
+      "tri": "CLE",
+      "name": "Cleveland Cavaliers",
+      "shortName": "Cavaliers",
+      "wins": 10,
+      "losses": 16,
+      "pct": ".385",
+      "gb": "8",
+      "streak": "L4",
+      "l10": "2-8"
     },
     {
       "rank": 12,
@@ -188,11 +188,11 @@
       "tri": "SAS",
       "name": "San Antonio Spurs",
       "shortName": "Spurs",
-      "wins": 21,
+      "wins": 22,
       "losses": 5,
-      "pct": ".808",
+      "pct": ".815",
       "gb": "-",
-      "streak": "W4",
+      "streak": "W5",
       "l10": "8-2"
     },
     {
@@ -203,7 +203,7 @@
       "wins": 19,
       "losses": 6,
       "pct": ".760",
-      "gb": "1.5",
+      "gb": "2",
       "streak": "W1",
       "l10": "6-4"
     },
@@ -215,7 +215,7 @@
       "wins": 20,
       "losses": 7,
       "pct": ".741",
-      "gb": "1.5",
+      "gb": "2",
       "streak": "W2",
       "l10": "8-2"
     },
@@ -227,7 +227,7 @@
       "wins": 19,
       "losses": 7,
       "pct": ".731",
-      "gb": "2",
+      "gb": "2.5",
       "streak": "L2",
       "l10": "7-3"
     },
@@ -239,7 +239,7 @@
       "wins": 18,
       "losses": 9,
       "pct": ".667",
-      "gb": "3.5",
+      "gb": "4",
       "streak": "W2",
       "l10": "6-4"
     },
@@ -251,7 +251,7 @@
       "wins": 15,
       "losses": 10,
       "pct": ".600",
-      "gb": "5.5",
+      "gb": "6",
       "streak": "L3",
       "l10": "5-5"
     },
@@ -263,7 +263,7 @@
       "wins": 14,
       "losses": 10,
       "pct": ".583",
-      "gb": "6",
+      "gb": "6.5",
       "streak": "W2",
       "l10": "7-3"
     },
@@ -275,7 +275,7 @@
       "wins": 13,
       "losses": 10,
       "pct": ".565",
-      "gb": "6.5",
+      "gb": "7",
       "streak": "W1",
       "l10": "5-5"
     },
@@ -287,7 +287,7 @@
       "wins": 14,
       "losses": 11,
       "pct": ".560",
-      "gb": "6.5",
+      "gb": "7",
       "streak": "L1",
       "l10": "6-4"
     },
@@ -299,7 +299,7 @@
       "wins": 13,
       "losses": 12,
       "pct": ".520",
-      "gb": "7.5",
+      "gb": "8",
       "streak": "W2",
       "l10": "4-6"
     },
@@ -311,7 +311,7 @@
       "wins": 11,
       "losses": 14,
       "pct": ".440",
-      "gb": "9.5",
+      "gb": "10",
       "streak": "W1",
       "l10": "3-7"
     },
@@ -323,7 +323,7 @@
       "wins": 8,
       "losses": 19,
       "pct": ".296",
-      "gb": "13.5",
+      "gb": "14",
       "streak": "L1",
       "l10": "3-7"
     },
@@ -335,7 +335,7 @@
       "wins": 7,
       "losses": 20,
       "pct": ".259",
-      "gb": "14.5",
+      "gb": "15",
       "streak": "L2",
       "l10": "4-6"
     },
@@ -347,7 +347,7 @@
       "wins": 5,
       "losses": 19,
       "pct": ".208",
-      "gb": "15",
+      "gb": "15.5",
       "streak": "L4",
       "l10": "1-9"
     },
@@ -359,7 +359,7 @@
       "wins": 3,
       "losses": 21,
       "pct": ".125",
-      "gb": "17",
+      "gb": "17.5",
       "streak": "L1",
       "l10": "2-8"
     }
