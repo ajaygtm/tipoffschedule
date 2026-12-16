@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:40:50.360Z",
+  "updated": "2026-12-16T20:52:25.991Z",
   "eastern": [
     {
       "rank": 1,
@@ -245,18 +245,6 @@
     },
     {
       "rank": 6,
-      "tri": "POR",
-      "name": "Portland Trail Blazers",
-      "shortName": "Trail Blazers",
-      "wins": 15,
-      "losses": 10,
-      "pct": ".600",
-      "gb": "6",
-      "streak": "L3",
-      "l10": "5-5"
-    },
-    {
-      "rank": 7,
       "tri": "DAL",
       "name": "Dallas Mavericks",
       "shortName": "Mavericks",
@@ -268,15 +256,27 @@
       "l10": "7-3"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "tri": "DEN",
       "name": "Denver Nuggets",
       "shortName": "Nuggets",
-      "wins": 13,
+      "wins": 14,
       "losses": 10,
-      "pct": ".565",
-      "gb": "7",
-      "streak": "W1",
+      "pct": ".583",
+      "gb": "6.5",
+      "streak": "W2",
+      "l10": "5-5"
+    },
+    {
+      "rank": 8,
+      "tri": "POR",
+      "name": "Portland Trail Blazers",
+      "shortName": "Trail Blazers",
+      "wins": 15,
+      "losses": 11,
+      "pct": ".577",
+      "gb": "6.5",
+      "streak": "L4",
       "l10": "5-5"
     },
     {
