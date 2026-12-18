@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:24:01.161Z",
+  "updated": "2026-12-18T10:58:11.310Z",
   "eastern": [
     {
       "rank": 1,
@@ -18,12 +18,12 @@
       "tri": "PHI",
       "name": "Philadelphia 76ers",
       "shortName": "76ers",
-      "wins": 18,
+      "wins": 19,
       "losses": 9,
-      "pct": ".667",
-      "gb": "1",
-      "streak": "L4",
-      "l10": "4-6"
+      "pct": ".679",
+      "gb": "0.5",
+      "streak": "W1",
+      "l10": "5-5"
     },
     {
       "rank": 3,
@@ -42,11 +42,11 @@
       "tri": "ATL",
       "name": "Atlanta Hawks",
       "shortName": "Hawks",
-      "wins": 15,
+      "wins": 16,
       "losses": 10,
-      "pct": ".600",
-      "gb": "3",
-      "streak": "L1",
+      "pct": ".615",
+      "gb": "2.5",
+      "streak": "W1",
       "l10": "6-4"
     },
     {
@@ -99,18 +99,6 @@
     },
     {
       "rank": 9,
-      "tri": "IND",
-      "name": "Indiana Pacers",
-      "shortName": "Pacers",
-      "wins": 11,
-      "losses": 15,
-      "pct": ".423",
-      "gb": "7.5",
-      "streak": "W2",
-      "l10": "6-4"
-    },
-    {
-      "rank": 10,
       "tri": "CLE",
       "name": "Cleveland Cavaliers",
       "shortName": "Cavaliers",
@@ -120,6 +108,18 @@
       "gb": "8",
       "streak": "W1",
       "l10": "2-8"
+    },
+    {
+      "rank": 10,
+      "tri": "IND",
+      "name": "Indiana Pacers",
+      "shortName": "Pacers",
+      "wins": 11,
+      "losses": 16,
+      "pct": ".407",
+      "gb": "8",
+      "streak": "L1",
+      "l10": "6-4"
     },
     {
       "rank": 11,
@@ -245,39 +245,39 @@
     },
     {
       "rank": 6,
+      "tri": "POR",
+      "name": "Portland Trail Blazers",
+      "shortName": "Trail Blazers",
+      "wins": 16,
+      "losses": 11,
+      "pct": ".593",
+      "gb": "6.5",
+      "streak": "W1",
+      "l10": "5-5"
+    },
+    {
+      "rank": 7,
       "tri": "DAL",
       "name": "Dallas Mavericks",
       "shortName": "Mavericks",
       "wins": 15,
-      "losses": 10,
-      "pct": ".600",
-      "gb": "6.5",
-      "streak": "W3",
-      "l10": "7-3"
+      "losses": 11,
+      "pct": ".577",
+      "gb": "7",
+      "streak": "L1",
+      "l10": "6-4"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "tri": "DEN",
       "name": "Denver Nuggets",
       "shortName": "Nuggets",
       "wins": 14,
-      "losses": 10,
-      "pct": ".583",
-      "gb": "7",
-      "streak": "W2",
-      "l10": "5-5"
-    },
-    {
-      "rank": 8,
-      "tri": "POR",
-      "name": "Portland Trail Blazers",
-      "shortName": "Trail Blazers",
-      "wins": 15,
       "losses": 11,
-      "pct": ".577",
-      "gb": "7",
-      "streak": "L4",
-      "l10": "5-5"
+      "pct": ".560",
+      "gb": "7.5",
+      "streak": "L1",
+      "l10": "4-6"
     },
     {
       "rank": 9,
