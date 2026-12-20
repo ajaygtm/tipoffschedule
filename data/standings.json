@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:58:42.170Z",
+  "updated": "2026-12-20T23:09:56.627Z",
   "eastern": [
     {
       "rank": 1,
@@ -135,27 +135,27 @@
     },
     {
       "rank": 12,
-      "tri": "WAS",
-      "name": "Washington Wizards",
-      "shortName": "Wizards",
+      "tri": "BKN",
+      "name": "Brooklyn Nets",
+      "shortName": "Nets",
       "wins": 10,
       "losses": 18,
       "pct": ".357",
       "gb": "10",
       "streak": "W1",
-      "l10": "3-7"
+      "l10": "6-4"
     },
     {
       "rank": 13,
-      "tri": "BKN",
-      "name": "Brooklyn Nets",
-      "shortName": "Nets",
-      "wins": 9,
-      "losses": 18,
-      "pct": ".333",
+      "tri": "WAS",
+      "name": "Washington Wizards",
+      "shortName": "Wizards",
+      "wins": 10,
+      "losses": 19,
+      "pct": ".345",
       "gb": "10.5",
-      "streak": "L2",
-      "l10": "5-5"
+      "streak": "L1",
+      "l10": "3-7"
     },
     {
       "rank": 14,
