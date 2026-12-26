@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:27:57.997Z",
+  "updated": "2026-12-26T23:26:21.578Z",
   "eastern": [
     {
       "rank": 1,
@@ -43,10 +43,10 @@
       "name": "Atlanta Hawks",
       "shortName": "Hawks",
       "wins": 18,
-      "losses": 11,
-      "pct": ".621",
-      "gb": "4",
-      "streak": "W1",
+      "losses": 12,
+      "pct": ".600",
+      "gb": "4.5",
+      "streak": "L1",
       "l10": "5-5"
     },
     {
@@ -138,15 +138,27 @@
       "tri": "CHA",
       "name": "Charlotte Hornets",
       "shortName": "Hornets",
-      "wins": 11,
+      "wins": 12,
       "losses": 18,
-      "pct": ".379",
-      "gb": "11",
-      "streak": "W2",
-      "l10": "6-4"
+      "pct": ".400",
+      "gb": "10.5",
+      "streak": "W3",
+      "l10": "7-3"
     },
     {
       "rank": 13,
+      "tri": "WAS",
+      "name": "Washington Wizards",
+      "shortName": "Wizards",
+      "wins": 12,
+      "losses": 20,
+      "pct": ".375",
+      "gb": "11.5",
+      "streak": "W1",
+      "l10": "5-5"
+    },
+    {
+      "rank": 14,
       "tri": "BKN",
       "name": "Brooklyn Nets",
       "shortName": "Nets",
@@ -156,18 +168,6 @@
       "gb": "11.5",
       "streak": "L1",
       "l10": "6-4"
-    },
-    {
-      "rank": 14,
-      "tri": "WAS",
-      "name": "Washington Wizards",
-      "shortName": "Wizards",
-      "wins": 11,
-      "losses": 20,
-      "pct": ".355",
-      "gb": "12",
-      "streak": "L1",
-      "l10": "4-6"
     },
     {
       "rank": 15,
@@ -273,10 +273,10 @@
       "name": "Portland Trail Blazers",
       "shortName": "Trail Blazers",
       "wins": 17,
-      "losses": 13,
-      "pct": ".567",
-      "gb": "8.5",
-      "streak": "L2",
+      "losses": 14,
+      "pct": ".548",
+      "gb": "9",
+      "streak": "L3",
       "l10": "3-7"
     },
     {
