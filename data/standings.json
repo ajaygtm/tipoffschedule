@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:52:01.603Z",
+  "updated": "2026-12-27T23:32:35.803Z",
   "eastern": [
     {
       "rank": 1,
@@ -213,11 +213,11 @@
       "name": "Houston Rockets",
       "shortName": "Rockets",
       "wins": 22,
-      "losses": 8,
-      "pct": ".733",
-      "gb": "3.5",
-      "streak": "W1",
-      "l10": "7-3"
+      "losses": 9,
+      "pct": ".710",
+      "gb": "4",
+      "streak": "L1",
+      "l10": "6-4"
     },
     {
       "rank": 4,
@@ -269,6 +269,18 @@
     },
     {
       "rank": 8,
+      "tri": "OKC",
+      "name": "Oklahoma City Thunder",
+      "shortName": "Thunder",
+      "wins": 18,
+      "losses": 14,
+      "pct": ".563",
+      "gb": "8.5",
+      "streak": "W3",
+      "l10": "7-3"
+    },
+    {
+      "rank": 9,
       "tri": "POR",
       "name": "Portland Trail Blazers",
       "shortName": "Trail Blazers",
@@ -278,18 +290,6 @@
       "gb": "9",
       "streak": "L3",
       "l10": "3-7"
-    },
-    {
-      "rank": 9,
-      "tri": "OKC",
-      "name": "Oklahoma City Thunder",
-      "shortName": "Thunder",
-      "wins": 17,
-      "losses": 14,
-      "pct": ".548",
-      "gb": "9",
-      "streak": "W2",
-      "l10": "6-4"
     },
     {
       "rank": 10,
